@@ -1,17 +1,15 @@
-Following tutorial describes the very basic procedure how to enable Powerlink communication from ROS. This package has been originally developed within the [Pathfinder project](http://www.smartroboticsys.eu/?p=2827&lang=en) and heavily tested during several months long pilot operation. 
+### Overview
+The main goal of this tutorial is to provide basic overview how to enable your PC running Ubuntu & ROS to communicate over Ethernet POWERLINK. Example ROS CPP node + B&R X20 series PLC project are included.
 
-The main goal of this tutorial is to provide basic overview how to configure your PC running Ubuntu 
+![](http://www.smartroboticsys.eu/wp-content/uploads/2017/06/powerlin_logo.jpg)
 
- 
-
-
-# Hardware requirements
+### Hardware requirements
 * B&R PLC X20CP14F84 or similar openPOWERLINK compatible PLC
 * Linux PC with Ethernet port
 
-# Software requirements
-* Ubuntu 14.04 LTS + ROS Indigo (might also work on 16.04LTS + Kinetic)
+### Software requirements
+* Ubuntu 14.04 LTS + ROS Indigo (should work on 16.04LTS + Kinetic)
 * B&R Automation Studio 
 
-
-This article describes how you can use openPOWERLINK on the Raspberry Pi2 and build your own distributed automation platform and control the signals of motors, sensors, actuators, relays etc. You will also learn how to use openCONFIGURATOR to configure the network. You can then modify the C programs included to send and receive data using the IO pins.
+### Where to go next
+First step: [Environment setup](https://github.com/SmartRoboticSystems/ros_powerlink/wiki/1.-Environment-Configuration)
