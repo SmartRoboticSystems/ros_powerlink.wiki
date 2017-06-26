@@ -1,4 +1,3 @@
-### Overview
 The main goal of this tutorial is to provide basic overview how to enable your PC running Ubuntu & ROS to communicate over Ethernet POWERLINK. Example ROS CPP node + B&R X20 series PLC project are included.
 
 ![](http://www.smartroboticsys.eu/wp-content/uploads/2017/06/powerlin_logo.jpg)
