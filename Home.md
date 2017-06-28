@@ -17,4 +17,4 @@ The main goal of this tutorial is to provide basic overview how to enable your P
 * B&R Automation Studio 
 
 ### Where to go next
-First step: [POWERLINK installation](https://github.com/SmartRoboticSystems/ros_powerlink/wiki/1.-Environment-Configuration)
+First step: [1. POWERLINK installation](https://github.com/SmartRoboticSystems/ros_powerlink/wiki/1.-POWERLINK-Installation)
